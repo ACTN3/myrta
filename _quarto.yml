@@ -1,0 +1,221 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "assets/images/og-preview.jpg"
+    - "assets/icons/ACTN3-logo.png"
+    - "assets/images/profile.jpg"
+
+website:
+  title: "Szymon Myrta | Bioinformatics Expert"
+  site-url: "https://actn3.github.io/ACTN3/"
+  repo-url: "https://github.com/ACTN3/ACTN3"
+  repo-actions: [edit, issue]
+  
+  navbar:
+    background: "#0d1117"
+    foreground: "#ffffff"
+    logo: "assets/icons/dna-logo.svg"
+    logo-alt: "SM Bioinformatics"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Services"
+        href: index.qmd#services
+      - text: "Portfolio"
+        href: portfolio.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - icon: github
+        href: "https://github.com/ACTN3Bioinformatics"
+        aria-label: "ACTN3 Bioinformatics GitHub"
+      - icon: linkedin
+        href: "https://linkedin.com/in/myrta/"
+        aria-label: "LinkedIn Profile"
+      - text: "📧 Contact"
+        href: contact.qmd
+  
+  page-footer:
+    background: "#0d1117"
+    left: |
+      © 2025 Szymon Myrta | ACTN3 Bioinformatics  
+      [🌐 actn3.pl](https://actn3.pl) | [📧 kontakt@actn3.pl](mailto:kontakt@actn3.pl)
+    right: |
+      Built with [Quarto](https://quarto.org) | 
+      [ORCID: 0000-0003-1714-6105](https://orcid.org/0000-0003-1714-6105)
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+    fig-responsive: true
+    page-layout: full
+    grid:
+      sidebar-width: 0px
+      body-width: 1200px
+      margin-width: 200px
+    include-in-header:
+      - text: |
+          <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+          
+          <!-- Primary Meta Tags -->
+          <meta name="title" content="Szymon Myrta - Bioinformatics Expert | NGS & AI Workflows">
+          <meta name="description" content="Expert bioinformatician with 9+ years in NGS analysis (RNA-seq, scRNA-seq, CRISPR screens). AI-powered genomic workflows for biotech and pharma.">
+          <meta name="keywords" content="bioinformatics, NGS analysis, RNA-seq, scRNA-seq, CRISPR screens, genomics, biotech, machine learning, AI, data science, Snakemake, Seurat, R Bioconductor, drug discovery, cancer research, personalized medicine">
+          <meta name="author" content="Szymon Myrta">
+          <meta name="robots" content="index, follow">
+          
+          <!-- Open Graph / Facebook (COMPLETE) -->
+          <meta property="og:type" content="website">
+          <meta property="og:url" content="https://actn3.github.io/ACTN3/">
+          <meta property="og:site_name" content="Szymon Myrta - Bioinformatics Expert">
+          <meta property="og:title" content="Szymon Myrta - Bioinformatics Expert | NGS & AI Workflows">
+          <meta property="og:description" content="Expert bioinformatician with 9+ years in NGS analysis (RNA-seq, scRNA-seq, CRISPR screens). AI-powered genomic workflows for biotech and pharma.">
+          <meta property="og:image" content="https://actn3.github.io/ACTN3/assets/images/og-preview.jpg">
+          <meta property="og:image:secure_url" content="https://actn3.github.io/ACTN3/assets/images/og-preview.jpg">
+          <meta property="og:image:type" content="image/png">
+          <meta property="og:image:width" content="1200">
+          <meta property="og:image:height" content="630">
+          <meta property="og:image:alt" content="Szymon Myrta - Bioinformatics Expert with 9+ years experience in NGS analysis, 500+ datasets analyzed, 6 publications">
+          <meta property="og:locale" content="en_US">
+          <meta property="og:locale:alternate" content="pl_PL">
+          
+          <!-- Twitter Card (COMPLETE) -->
+          <meta name="twitter:card" content="summary_large_image">
+          <meta name="twitter:domain" content="actn3.github.io">
+          <meta name="twitter:url" content="https://actn3.github.io/ACTN3/">
+          <meta name="twitter:title" content="Szymon Myrta - Bioinformatics Expert | NGS & AI Workflows">
+          <meta name="twitter:description" content="Expert bioinformatician with 9+ years in NGS analysis (RNA-seq, scRNA-seq, CRISPR screens). AI-powered genomic workflows for biotech and pharma.">
+          <meta name="twitter:image" content="https://actn3.github.io/ACTN3/assets/images/og-preview.jpg">
+          <meta name="twitter:image:alt" content="Szymon Myrta - Bioinformatics Expert with 9+ years experience">
+          
+          <!-- Schema.org Structured Data -->
+          <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Szymon Myrta",
+            "url": "https://actn3.github.io/ACTN3/",
+            "image": "https://actn3.github.io/ACTN3/assets/images/profile.jpg",
+            "sameAs": [
+              "https://linkedin.com/in/myrta/",
+              "https://github.com/ACTN3Bioinformatics",
+              "https://orcid.org/0000-0003-1714-6105"
+            ],
+            "jobTitle": "Bioinformatics Expert",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "ACTN3 Bioinformatics",
+              "url": "https://actn3.pl"
+            },
+            "knowsAbout": [
+              "Bioinformatics",
+              "NGS Analysis",
+              "RNA-seq",
+              "Single-cell RNA-seq",
+              "CRISPR Screens",
+              "Machine Learning",
+              "Genomics",
+              "Computational Biology",
+              "Cancer Research",
+              "Personalized Medicine",
+              "Drug Discovery",
+              "Bioinformatics Services",
+              "NGS Data Processing",
+              "Pipeline Development",
+              "Machine Learning for Genomics",
+              "AI-Powered Genomic Workflows"
+            ],
+            "alumniOf": [
+              {
+                "@type": "EducationalOrganization",
+                "name": "Cranfield University"
+              },
+              {
+                "@type": "EducationalOrganization",
+                "name": "University of Cambridge"
+              }
+            ]
+          }
+          </script>
+          
+          <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "ACTN3 Bioinformatics",
+            "url": "https://actn3.pl",
+            "logo": "https://actn3.github.io/ACTN3/assets/icons/ACTN3-logo.png",
+            "sameAs": [
+              "https://github.com/ACTN3Bioinformatics"
+            ],
+            "founder": {
+              "@type": "Person",
+              "name": "Szymon Myrta"
+            },
+            "description": "Bioinformatics services specializing in NGS analysis, pipeline development, and AI-powered genomic workflows",
+            "areaServed": "Worldwide",
+            "serviceType": [
+              "Bioinformatics Analysis",
+              "NGS Data Processing",
+              "Pipeline Development",
+              "Machine Learning for Genomics"
+            ]
+          }
+          </script>
+          
+          <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            "name": "ACTN3 Bioinformatics Services",
+            "description": "Expert bioinformatics consulting and analysis services for biotech, pharma, and academic institutions",
+            "provider": {
+              "@type": "Person",
+              "name": "Szymon Myrta"
+            },
+            "areaServed": "Worldwide",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Bioinformatics Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "NGS Analysis",
+                    "description": "RNA-seq, scRNA-seq, ChIP-seq, CRISPR screen analysis"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pipeline Development",
+                    "description": "Snakemake and Nextflow workflow development with Docker containerization"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI-Powered Analysis",
+                    "description": "Machine learning for genomics and predictive modeling"
+                  }
+                }
+              ]
+            }
+          }
+          </script>
+    
+execute:
+  freeze: auto
+  echo: false
+  warning: false

@@ -1,0 +1,193 @@
+---
+title: "About"
+---
+
+## 👋 Hi, I'm Szymon {.section-title}
+
+::: {.about-hero}
+![Szymon Myrta](assets/images/profile.jpg){.profile-image}
+
+**Bioinformatics Expert | 10+ Years | Founder of ACTN3 Bioinformatics**
+
+I transform complex genomic data into actionable insights through reproducible pipelines,  
+cutting-edge analysis, and AI-powered workflows.
+
+::: {.actn3-badge}
+⚡ Named after the ACTN3 "Speed Gene" - symbolizing fast, efficient, high-performance bioinformatics
+:::
+:::
+
+------------------------------------------------------------------------
+
+## 💼 Professional Journey {.section-title}
+
+### 🔬 **Bioinformatician** | Roche (via Avenga)
+
+*May 2017 - Present | Remote*
+
+Leading bioinformatics analysis for oncology and immunology research projects at one of the world's largest pharmaceutical companies.
+
+**Key Achievements:**
+
+▸ Co-authored **6 publications** in top-tier journals (iScience, Clinical Cancer Research, Cancer Immunology Research, EMBO Molecular Medicine)  
+▸ Analyzed >**800 patient samples** across multiple clinical trials (OAK, POPLAR, gp28363)  
+▸ Processed **~160,000 sgRNAs** in genome-wide CRISPR screens  
+▸ Developed **113-gene classifier** with 87-91% cross-cohort validation  
+▸ Built **ML-ready datasets** from scRNA-seq CRISPR perturbation screens
+
+**Technical Focus:**
+
+▸ NGS analysis (RNA-seq, scRNA-seq, ChIP-seq, scTCR/scBCR-seq, WGS/WES)  
+▸ CRISPR/ORF screen analysis  
+▸ Machine learning & predictive modeling  
+▸ Multi-omics data integration (TCGA, GEO, clinical trials)  
+▸ Pipeline development (Snakemake, Docker, HPC)  
+▸ R package development for internal workflows
+
+------------------------------------------------------------------------
+
+### 💻 **LIMS Developer & Bioinformatician** | Ardigen
+
+*September 2015 - April 2017 | Kraków, Poland*
+
+▸ Designed & maintained LIMS software (StarLIMS, JScript.NET, T-SQL)  
+▸ Developed R package supporting drug discovery workflows  
+▸ Integrated bioinformatics tools with laboratory information systems
+
+------------------------------------------------------------------------
+
+### 🧪 **LIMS Developer & ISO Coordinator** | Selvita
+
+*August 2014 - August 2015 | Kraków, Poland*
+
+▸ Led StarLIMS implementation in collaboration with Abbott  
+▸ Coordinated QA for ISO compliance during system deployment  
+▸ Bridge between IT, lab operations, and quality assurance
+
+------------------------------------------------------------------------
+
+### 🎓 **Visiting Student** | University of Cambridge
+*May 2013 - September 2013 | Anne McLaren Laboratory*
+
+**Project:** Computational analysis of long non-coding RNAs during neural differentiation  
+**Supervisor:** Dr. Mark Kotter  
+**Methods:** R-based microarray analysis in stem cell biology
+
+------------------------------------------------------------------------
+
+## 🛠️ Technical Skills {.section-title}
+
+### **Core Bioinformatics**
+
+**NGS Technologies:**  
+✓ RNA-seq: limma-voom, edgeR, DESeq2, HTSeqGenie, GSNAP  
+✓ scRNA-seq: Seurat, Scanpy, UMAP, cell type annotation  
+✓ CRISPR screens: crisprVerse, MAGeCK, TMM normalization  
+✓ ChIP-seq, ATAC-seq, CUT&RUN: peak calling, motif enrichment  
+✓ scTCR/scBCR-seq: immune repertoire profiling  
+✓ WGS/WES: GATK, variant calling, COSMIC signatures  
+✓ Spatial transcriptomics: 10X Visium analysis  
+✓ Long-read sequencing: PacBio, Nanopore  
+✓ Methylation: WGBS, Infinium arrays
+
+**Analysis Methods:**  
+✓ Pathway analysis: fgsea, MSigDB, IPA, Metacore GeneGO  
+✓ Differential expression: limma, edgeR, DESeq2  
+✓ Functional genomics: CRISPR/ORF screen hit calling
+
+### **Machine Learning & Statistics**
+
+**Unsupervised:**  
+✓ Consensus NMF, hierarchical clustering, PCA/UMAP
+
+**Supervised:**  
+✓ PAM, caret, feature engineering, cross-validation design
+
+**Clinical:**  
+✓ Survival analysis: Cox models, Kaplan-Meier, survfit  
+✓ Statistical tests: ANOVA, t-tests, Mann-Whitney U, FDR correction
+
+### **Software Development**
+
+**R Package Development:**  
+✓ Package structure: devtools, usethis, roxygen2  
+✓ Documentation: pkgdown websites, vignettes  
+✓ Testing: testthat, unit tests, CI/CD  
+✓ CRAN/Bioconductor submission standards  
+
+**Workflow Engineering:**  
+✓ Snakemake, Nextflow, Bash scripting
+
+**Reproducibility:**  
+✓ RMarkdown, Quarto, literate programming
+
+**Infrastructure:**  
+✓ Version control: Git, GitHub/GitLab, CI/CD  
+✓ Compute: HPC clusters, Docker, parallel processing  
+✓ Data wrangling: dplyr, data.table, FASTQ/BAM/VCF parsing
+
+### **Visualization & Deployment**
+
+**Static Graphics:**  
+✓ ggplot2, ComplexHeatmap, volcano plots, survival curves
+
+**Interactive:**  
+✓ Shiny apps, plotly, custom dashboards
+
+**Documentation:**  
+✓ Quarto websites, dynamic RMarkdown, GitHub Pages
+
+### **Data Sources & Integration**
+
+**Public Databases:**  
+✓ TCGA, GEO, EGA, SRA, cBioPortal, FoundationOne
+
+**Clinical Data:**  
+✓ OAK/POPLAR trials, patient stratification
+
+**Platforms:**  
+✓ Illumina (HiSeq/NovaSeq), 10X Genomics, PacBio, Affymetrix
+
+------------------------------------------------------------------------
+
+## 🌍 Languages {.section-title}
+
+▸ 🇬🇧 **English:** Fluent - Scientific communication, publications, international teams  
+▸ 🇵🇱 **Polish:** Native
+
+------------------------------------------------------------------------
+
+## 💡 What Drives Me {.section-title}
+
+::: {.motivation-section}
+### 🚀 **Professional Interests (2025 & Beyond)**
+
+▸ 🤖 **AI in Bioinformatics:** LLM-assisted analysis, automated QC, AI-powered variant calling  
+▸ 🧬 **Multi-Modal Omics:** Spatial transcriptomics, single-cell + proteomics + epigenomics integration  
+▸ 🧪 **Non-coding RNA:** lncRNA, miRNA, circRNA in cancer & development; integration and correlation analysis between ncRNA and mRNA; identifying ncRNA regulators of protein-coding genes; regulatory network reconstruction  
+▸ 📦 **Software Development:** R package development (Bioconductor standards)  
+▸ ⚙️ **Workflow Engineering:** Positron IDE + Quarto, Nextflow DSL2, cloud-native pipelines  
+▸ 🎯 **CRISPR & Functional Genomics:** Perturb-seq, base/prime editor screens, screen validation workflows  
+▸ 🏥 **Precision Medicine:** Real-time clinical decision support, pharmacogenomics, liquid biopsy, patient-specific modeling
+
+### 🏃 **Personal Passions**
+
+▸ 📚 Continuous learning & skill development  
+▸ 🏃 Licensed athletics referee  
+▸ 💪 Healthy lifestyle & professional athletics training  
+▸ 🧘 Work-life balance advocacy
+:::
+
+------------------------------------------------------------------------
+
+## 🤝 Let's Work Together {.section-title}
+
+::: {.about-cta}
+I'm passionate about turning complex genomic data into discoveries that matter.
+
+Whether you're a **biotech startup**, **academic lab**, **pharma company**, or **CRO**, let's discuss how I can help accelerate your research with cutting-edge bioinformatics solutions.
+
+**Connect with me:**
+
+[📧&nbsp;Email](mailto:szymon.myrta@gmail.com){.btn-primary-large} [💼&nbsp;LinkedIn](https://linkedin.com/in/myrta/){.btn-secondary-large} [📋&nbsp;ORCID](https://orcid.org/0000-0003-1714-6105){.btn-secondary}
+:::
